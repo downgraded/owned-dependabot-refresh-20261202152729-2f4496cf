@@ -1,0 +1,9 @@
+{
+  "name": "owned-refresh-consumer",
+  "version": "1.0.0",
+  "private": true,
+  "packageManager": "pnpm@12.8.1",
+  "dependencies": {
+    "lodash": "4.17.20"
+  }
+}
